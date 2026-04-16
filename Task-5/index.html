@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!DOCTYPE html>
+
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Promise Demo</title>
+    </head>
+
+    <body>
+
+        <h2>Promise Example</h2>
+
+        <!-- Button to trigger loading -->
+        <button id="load-btn">Load Data</button>
+
+        <!-- Status text -->
+        <p id="status">Click the button to load data</p>
+
+        <script>
+            document.getElementById("load-btn").addEventListener("click", () => {
+                document.getElementById("status").innerText = "Loading...";
+
+                let promise = new Promise((resolve, reject) => {
+                    setTimeout(() => {
+                        resolve("Data Loaded");
+                    }, 2000);
+                });
+
+                promise.then((data) => {
+                    document.getElementById("status").innerText = data;
+                });
+            });
+        </script>
+
+
+    </body>
+
+    </html>
+
+</body>
+
+</html>
